@@ -1,7 +1,15 @@
+<div align="center">
+
+### Especialista em cibersegurança para empresas e SaaS
+
+Fundador da [Cyberward](https://www.cyberward.com.br). Dados, sistemas, acessos, backup e resposta a ataque.
+
+</div>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mrz1nn/Mrz1nn/main/dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mrz1nn/Mrz1nn/main/light.svg">
-  <img alt="Paulo Amorim" src="https://raw.githubusercontent.com/Mrz1nn/Mrz1nn/main/light.svg">
+  <img alt="Paulo Amorim, especialista em cibersegurança para empresas e SaaS" src="https://raw.githubusercontent.com/Mrz1nn/Mrz1nn/main/light.svg">
 </picture>
 
 <div align="center">
